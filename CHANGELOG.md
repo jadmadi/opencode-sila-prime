@@ -2,6 +2,11 @@
 
 Notable changes to opencode-sila-prime. Versions use CalVer (YYYY.MM.MICRO).
 
+## 2026.12.0
+
+- Add a Tear model test and `test:tear` script.
+- Verified against OpenCode 2.5.1. No behavior change.
+
 ## 2026.10.1
 
 - Verified against OpenCode 2.1.4. No behavior change.
